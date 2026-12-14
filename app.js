@@ -1,6 +1,7 @@
 function greet(name) {
-  return `Hello, ${name}! Welcome to the CI-protected repository.`;
+  return `Hi ${name}! Updated from the feature branch.`;
 }
 
 console.log(greet("Developer"));
 module.exports = { greet };
+
